@@ -1,18 +1,66 @@
-# 💫 About Me:
-You can fill your GitHub profile README like this as a 3rd-year AIML student working on AI projects:<br><br>**I’m currently working on**<br>AI-Assisted Telemedicine KIOSK for Rural India, RAG Chatbots, and STP Automation using AI & PLC data integration.<br><br> **I’m looking to collaborate on**<br>AI/ML projects, LangChain & RAG applications, Python development, and IoT-based automation systems.<br><br>**I’m looking for help with**<br>Advanced LLM applications, MLOps, cloud deployment, and industrial AI solutions.<br><br> **I’m currently learning**<br>LangChain, LangGraph, PostgreSQL, TimescaleDB, Vector Databases, and Generative AI.<br><br> **Ask me about**<br>Python, C++, Machine Learning, LangChain, RAG, PostgreSQL, and AI project development.<br><br> **Fun fact**<br>I enjoy building real-world AI solutions that combine software, automation, and industrial systems.<br>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:2c5364&height=140&section=header&text=S.%20Rahul&fontSize=48&fontColor=ffffff&fontAlignY=45&desc=Junior%20AI%20Engineer%20%C2%B7%20ParyAI%20Solutions%20Pvt.%20Ltd.&descSize=18&descAlignY=72" width="100%" alt="S. Rahul, Junior AI Engineer"/>
 
-## 🌐 Socials:
-[![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@sadamrahul2177?si=soVYYlZoxw3mSC_I [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sr481881@gmail.com) 
+AI & Machine Learning Engineer focused on RAG applications, LLM tooling and industrial automation.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=RAHUL5347&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=RAHUL5347&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=RAHUL5347&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+[![Email](https://img.shields.io/badge/Email-sr481881%40gmail.com-0f2027?style=flat-square&logo=gmail&logoColor=white)](mailto:sr481881@gmail.com)
+[![YouTube](https://img.shields.io/badge/YouTube-@sadamrahul2177-0f2027?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@sadamrahul2177)
+[![GitHub](https://img.shields.io/badge/GitHub-RAHUL5347-0f2027?style=flat-square&logo=github&logoColor=white)](https://github.com/RAHUL5347)
 
----
-[![](https://komarev.com/ghpvc/?username=RAHUL5347&icon=0&color=0)](https://visitcount.itsvg.in)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## About
+
+I am a Junior AI Engineer at **ParyAI Solutions Pvt. Ltd.**, building AI and machine learning systems that connect software with real industrial data. My work spans conversational AI, data pipelines and automation, with a focus on solutions that run in real-world environments.
+
+## Current Work
+
+- AI-assisted telemedicine kiosk for rural India
+- RAG chatbots and LLM-based applications
+- STP automation using AI and PLC data integration
+
+## Currently Learning
+
+LangChain, LangGraph, PostgreSQL, TimescaleDB, vector databases and generative AI.
+
+## Open To
+
+- **Collaboration:** AI/ML projects, LangChain and RAG applications, Python development, IoT-based automation
+- **Guidance on:** advanced LLM applications, MLOps, cloud deployment and industrial AI
+
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Languages | Python, C, C++, Java, SQL |
+| AI / ML | LangChain, RAG, Pandas, NumPy, Matplotlib |
+| Databases | PostgreSQL |
+| Tools | Git, GitHub, VS Code |
+| Exploring | LangGraph, TimescaleDB, vector databases, ABAP / SAP |
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
+</p>
+
+## Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [MINI_PROJECT_KISOK](https://github.com/RAHUL5347/MINI_PROJECT_KISOK) | Kiosk management system that captures user details and tracks symptoms using QR codes | Node.js, Express, MongoDB |
+| [abap-student-project](https://github.com/RAHUL5347/abap-student-project) | Student grade report with course filter and ALV grid output, abapGit-ready | ABAP, SAP, abapGit |
+
+## GitHub Activity
+
+<p align="center">
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=RAHUL5347&show_icons=true&theme=transparent&title_color=2c5364&icon_color=2c5364&text_color=586069&hide_border=true" alt="GitHub stats"/>
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAHUL5347&layout=compact&theme=transparent&title_color=2c5364&text_color=586069&hide_border=true" alt="Top languages"/>
+</p>
