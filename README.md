@@ -22,6 +22,13 @@ I am a Junior AI Engineer at **ParyAI Solutions Pvt. Ltd.** (Bengaluru), buildin
 - PostgreSQL / TimescaleDB workflows for high-volume time-series sensor data
 - PLC communication and Modbus TCP data pipelines for live plant parameters
 
+## Experience
+
+| Role | Organization | Period |
+|---|---|---|
+| Junior AI Engineer | ParyAI Solutions Pvt. Ltd., Bengaluru | June 2026 – Present |
+| Python Developer Intern | EZTS (Remote) | Apr 2024 – July 2024 |
+
 ## Currently Learning
 
 LangChain, LangGraph, vector databases and generative AI.
@@ -65,6 +72,13 @@ LangChain, LangGraph, vector databases and generative AI.
 
 - Learning Basic ABAP Programming (Beginner Level)
 - Python Internship Certification – EZTS
+- Claude 101
+
+## Achievements
+
+- Four-time Inter-College Football Champion
+- State-Level Football Team
+- All India Inter Steel Plants Football Championship
 
 ## GitHub Activity
 
